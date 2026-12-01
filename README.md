@@ -800,4 +800,4 @@ Expected size: ~40–60 MB (Python runtime + all dependencies bundled).
 
 ---
 
-*TempAccess AD — built with Python, tkinter, ldap3*
+*TempAccess AD — built with Python, tkinter, ldap3, used [Claude](https://claude.ai)*
