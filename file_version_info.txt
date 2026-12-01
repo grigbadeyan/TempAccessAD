@@ -1,0 +1,31 @@
+# PyInstaller version resource for TempAccess AD.
+# Use with:  pyinstaller --version-file file_version_info.txt ...
+# Keep filevers/prodvers and the version strings in step with core/version.py.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [StringStruct('CompanyName', 'IT HelpDesk'),
+         StringStruct('FileDescription', 'TempAccess AD — time-limited AD group access'),
+         StringStruct('FileVersion', '1.0.0'),
+         StringStruct('InternalName', 'TempAccessAD'),
+         StringStruct('LegalCopyright', 'Internal use'),
+         StringStruct('OriginalFilename', 'TempAccessAD.exe'),
+         StringStruct('ProductName', 'TempAccess AD'),
+         StringStruct('ProductVersion', '1.0.0'),
+         StringStruct('Comments', 'Time-limited Active Directory group access, granted and removed on schedule, tracked by Jira ticket.')])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
